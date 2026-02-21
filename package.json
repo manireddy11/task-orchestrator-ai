@@ -1,3 +1,5 @@
 {
   "name": "task-orchestrator-ai",
   "version": "1.0.0",
+  "type": "module",
+  "description": "AI-powered task orchestration with dependency tracking and auto-schedu...",
