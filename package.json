@@ -5,3 +5,5 @@
   "description": "AI-powered task orchestration with dependency tracking and auto-schedu...",
   "main": "src/cli.js",
   "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test",
