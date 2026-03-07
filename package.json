@@ -10,3 +10,7 @@
     "demo": "echo \"DEMO: run start\""
   },
   "bin": {
+    "task_orchestrator_ai": "./bin/cli.js"
+  },
+  "engines": {
+    "node": ">=20"
