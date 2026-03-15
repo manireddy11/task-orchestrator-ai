@@ -16,3 +16,10 @@
     "node": ">=20"
   },
   "author": "MANINDRA REDDY <reddy71042@gmail.com>",
+  "license": "MIT",
+  "keywords": [
+    "cli",
+    "nodejs",
+    "tool"
+  ]
+}
