@@ -14,3 +14,5 @@ export async function runCli(args) {
       process.exit(0);
     case 'demo':
       runDemo();
+      process.exit(0);
+    case 'version':
