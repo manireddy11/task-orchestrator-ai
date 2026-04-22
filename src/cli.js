@@ -19,3 +19,5 @@ export async function runCli(args) {
       console.log(P_NAME + ' 1.0.0\n(c) 2026 'MANINDRA REDDY' - MIT License');
       process.exit(0);
     default:
+      console.error('Unknown command:', program || 'CLI');
+      showHelp();
