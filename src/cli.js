@@ -34,3 +34,5 @@ function showHelp() {
 }
 
 function runDemo() {
+  console.log(`TaskOrchestratorAi. Welcome to task orchestrator ai! This is a minimal demo. Run npm start for the real CLI.`);
+}
